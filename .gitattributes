@@ -1,0 +1,3 @@
+# Bundled Bootstrap assets.
+public/css/bootstrap.css linguist-vendored
+public/js/bootstrap.js linguist-vendored
